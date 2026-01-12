@@ -2,12 +2,11 @@
 -------------------------------------------------------------------------------------------------------------
 
 
-Project Manager at a Waste Managament Company and Frontend Developer.
+Project & Product Manager
 -----------------------------------------------------------------------------------------------------------------------
 
 -   🌍  I'm based in San Sebastian, Spain
--   🖥️  www.studioroma.dev
--   🧠  Getting better at TypeScript and Node Js 
+-   🖥️  Currently building a company from my passion -> If you also love golf, check it out at www.teeup.es
 
 ### Skills
 
