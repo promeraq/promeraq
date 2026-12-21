@@ -2,8 +2,7 @@
 -------------------------------------------------------------------------------------------------------------
 
 
-Project & Product Manager
------------------------------------------------------------------------------------------------------------------------
+### Project & Product Manager
 
 -   🌍  I'm based in San Sebastian, Spain
 -   🖥️  Currently building a company from my passion -> If you also love golf, check it out at www.teeup.es
